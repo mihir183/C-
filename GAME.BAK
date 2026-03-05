@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{int  c=1,r;
+ clrscr();
+ for(r=1;r<=24;r++)
+ {
+ clrscr();
+ gotoxy(c,r);
+ textattr(r+r);
+ printf("LJ MCA");
+ delay(50);
+ }
+ getch();
+}

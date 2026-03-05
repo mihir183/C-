@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<conio.h>
+struct student
+{
+ int id;
+ char name[20];
+ float per;
+}s[2];
+void struct student read()
+{
+ printf("Enter id :");
+ scanf("%d",);

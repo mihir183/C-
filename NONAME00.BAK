@@ -1,0 +1,21 @@
+#include <string.h>
+#include <stdio.h>
+#include<conio.h>
+
+void main()
+{
+   char *buf1 = "nayan", *buf2 = "naybn";
+   int ptr;
+   clrscr();
+   ptr = strcmpi(buf2, buf1);
+
+   if (ptr > 0)
+      printf("buffer 2 is greater than buffer 1\n");
+
+   if (ptr < 0)
+      printf("buffer 2 is less than buffer 1\n");
+
+   if (ptr == 0)
+      printf("buffer 2 equals buffer 1\n");
+getch();
+}

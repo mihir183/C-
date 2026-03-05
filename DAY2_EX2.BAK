@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int stno,eno,tot=0;
+clrscr();
+printf("stno :");
+scanf("%d",&stno);
+printf("eno :");
+scanf("%d",&eno);
+for(stno=1;stno<=eno;stno++)
+{
+tot=tot+stno;
+}
+printf("Total is :%d",tot);
+getch();
+}

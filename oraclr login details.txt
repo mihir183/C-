@@ -1,0 +1,4 @@
+run command line sql
+connect
+user name v: system
+password :mihir18
